@@ -2,6 +2,10 @@
 
 
 **CPU Android:**
+
+***
+
+
 Processor	: ARMv7 Processor rev 0 (v7l)
 processor	: 0
 BogoMIPS	: 38.40
